@@ -1,0 +1,7 @@
+import { Game } from '../types';
+export const demoGames: Game[] = [
+  { id: 'hades', title: 'Hades', cover: 'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800', description: 'Desafie o deus dos mortos em um roguelike mitológico.', releaseDate: '2020-09-17', genres: ['RPG', 'Ação'], platforms: ['PC', 'Nintendo Switch'], status: 'playing', rating: 9, hours: 18, notes: '', favorite: true },
+  { id: 'celeste', title: 'Celeste', cover: 'https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=800', description: 'Uma jornada difícil e emocionante até o topo da montanha.', releaseDate: '2018-01-25', genres: ['Plataforma', 'Indie'], platforms: ['PC', 'Nintendo Switch'], status: 'completed', rating: 10, hours: 14, notes: 'Trilha sonora incrível.', favorite: true, completedAt: '2025-06-20' },
+  { id: 'stardew', title: 'Stardew Valley', cover: 'https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=800', description: 'Construa uma nova vida em uma pequena fazenda.', releaseDate: '2016-02-26', genres: ['Simulação', 'RPG'], platforms: ['PC', 'Android', 'iOS'], status: 'wishlist', rating: 0, hours: 0, notes: '', favorite: false },
+  { id: 'elden-ring', title: 'Elden Ring', cover: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800', description: 'Explore um vasto mundo de fantasia sombria.', releaseDate: '2022-02-25', genres: ['RPG', 'Ação'], platforms: ['PC', 'PlayStation 5', 'Xbox Series X/S'], status: 'paused', rating: 8, hours: 42, notes: '', favorite: false },
+];
